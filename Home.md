@@ -3,7 +3,7 @@ Welcome to the RoadNarrows peripherals wiki!
 This package provides ROS nodes for a variety of hardware peripherals used by RoadNarrows Robotics.
 * **Now Available:**
   * xbox_360 controller (now available!)
-* **coming soon:** 
+* **Coming Soon:** 
   * yost IMU
   * roboteq motor controllers
   * qik motor controller
