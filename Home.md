@@ -1,4 +1,4 @@
-Welcome to the peripherals wiki!
+Welcome to the RoadNarrows peripherals wiki!
 
 This package provides ROS nodes for a variety of hardware peripherals used by RoadNarrows Robotics.
 
